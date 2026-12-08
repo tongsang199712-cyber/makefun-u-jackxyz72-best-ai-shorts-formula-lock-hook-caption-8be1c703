@@ -1,0 +1,1 @@
+HOOK 0-2s: alarm 06:00, balance moved — "My AI traded while I slept." CAPTIONS: word-by-word, yellow money/numbers. RETENTION: beats 02:00/03:30/05:00, glitch on the fail, payoff balance, loop tomorrow's question. TOOLS: CapCut/ElevenLabs/Whisper; rerun 3 locks each Short.
